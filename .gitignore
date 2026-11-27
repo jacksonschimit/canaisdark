@@ -4,3 +4,4 @@ video/out/
 *.log
 # áudio tratado é gerado de novo pelos scripts
 gravacoes/tratadas/
+__pycache__/
