@@ -38,7 +38,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 - [x] **Claude:** avaliar o vídeo do X sobre Claude + Higgsfield + Remotion (`docs/avaliacao-video-claude-higgsfield.md`).
 - [x] **Claude:** mapear o que ainda depende do dono e propor automações (`docs/automacao-do-dono.md`).
 - [x] **Dono:** decisão 9 (aprovar por exceção e ordem de construção): A.
-- [ ] **Dono:** responder as decisões 1 a 8 (`docs/decisoes-pendentes.md`); definir nome e cores.
+- [x] **Dono:** decisões 1 a 8 respondidas em 27/11/2026 (`docs/decisoes-pendentes.md`).
+- [ ] **Claude:** pesquisar o tema 4 da fila (o grande rebaixado) a partir de 3/12/2026. (`docs/decisoes-pendentes.md`); definir nome e cores.
 - [ ] **Dono + Claude:** analisar o Peleja e os canais parecidos listados em `docs/referencias.md`.
 - [ ] **Claude:** reescrever o roteiro do Cruzeiro na estrutura do plano, com ficha e "valeu a pena?" para cada personagem.
 

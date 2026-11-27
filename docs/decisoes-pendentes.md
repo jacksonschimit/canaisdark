@@ -1,5 +1,23 @@
 # Decisões pendentes do dono
 
+## Decididas em 27/11/2026
+
+| # | Decisão | Escolha do dono |
+|---|---|---|
+| 1 | Tema do segundo vídeo | Flamengo (pela ordem da decisão 6) |
+| 2 | Duração do vídeo longo | **10 a 12 minutos** (cerca de 1.500 a 1.800 palavras narradas) |
+| 3 | Frequência | A: um longo por semana + 3 cortes, abrindo com 3 vídeos de reserva. Reduzir a cadência só quando o processo estiver redondo |
+| 4 | Quadros recorrentes | A: os quatro |
+| 5 | Mascote | A: decidir junto com nome e cores |
+| 6 | Ordem dos vídeos | Aprovada, com dois temas novos: a nova SAF do Vasco e o clube grande rebaixado em 2026. Fila atualizada em `docs/fila-de-temas.md` |
+| 7 | Imagens por IA | A: testar em um trecho do piloto antes de assinar |
+| 8 | Comandos por etapa | A: construir junto com o piloto |
+| 9 | Tirar trabalho do dono | A |
+
+As seções abaixo ficam como histórico das opções apresentadas.
+
+
+
 O Claude pesquisa e propõe; o dono decide. Cada decisão tem opções, uma recomendação e o motivo. Atualizado em 12/11/2026.
 
 Para responder, basta dizer o número da decisão e a letra (ex.: "1A, 2A, 3B").

@@ -2,13 +2,13 @@
 
 Como é um vídeo do canal, do primeiro segundo à publicação, e como é a semana de produção. Complementa `docs/metodo-conteudo.md` (como escolher tema e escrever) e segue as regras do `CLAUDE.md`.
 
-**Estado:** proposta de 12/11/2026 para o dono aprovar ou ajustar. Horários, durações e frequência são hipóteses de partida: ainda não há número nenhum do canal para sustentá-los.
+**Estado:** aprovado pelo dono em 27/11/2026 (decisões 2 a 5). Horários, durações e frequência são hipóteses de partida: ainda não há número nenhum do canal para sustentá-los.
 
 ## 1. O vídeo longo
 
 | Item | Proposta |
 |---|---|
-| Duração | 8 a 12 minutos (1.200 a 1.800 palavras narradas) |
+| Duração | **10 a 12 minutos** (cerca de 1.500 a 1.800 palavras narradas). Decisão do dono, 27/11/2026 |
 | Formato | 1920x1080, animação gráfica com a narração do dono |
 | Promessa do canal | "A história do dinheiro por trás do seu time", contada para torcedor |
 | Frequência | 1 por semana |
@@ -80,7 +80,7 @@ Quinta à noite e os dias dos cortes são ponto de partida. Evitar publicar na h
 
 ## 6. Fila de temas
 
-A fila atual, com a avaliação de cada tema e a ordem proposta, está em `docs/decisoes-pendentes.md`, decisão 6. Inclui os três temas sugeridos pelo dono em 13/11/2026 (Memphis no Corinthians, Grêmio 2021 e São Paulo).
+A fila atual está em `docs/fila-de-temas.md`.
 
 ## 7. Decisões que faltam do dono
 
