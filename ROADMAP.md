@@ -35,7 +35,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 
 - [x] **Claude:** propor o plano do canal: formato do vídeo, cortes, embalagem, semana de produção, fila de temas (`docs/plano-do-canal.md`).
 - [x] **Claude:** levar ao dono as decisões com opções e recomendação (`docs/decisoes-pendentes.md`).
-- [ ] **Dono:** responder as decisões 1 a 6 (`docs/decisoes-pendentes.md`); definir nome e cores.
+- [x] **Claude:** avaliar o vídeo do X sobre Claude + Higgsfield + Remotion (`docs/avaliacao-video-claude-higgsfield.md`).
+- [ ] **Dono:** responder as decisões 1 a 8 (`docs/decisoes-pendentes.md`); definir nome e cores.
 - [ ] **Dono + Claude:** analisar o Peleja e os canais parecidos listados em `docs/referencias.md`.
 - [ ] **Claude:** reescrever o roteiro do Cruzeiro na estrutura do plano, com ficha e "valeu a pena?" para cada personagem.
 
@@ -48,6 +49,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 
 ## Fase 3 — Pipeline do vídeo longo
 
+- [ ] **Claude:** comandos do projeto para cada etapa (`/pesquisar`, `/roteiro`, `/cenas`, `/montar`, `/cortes`), se aprovados (decisão 8).
+- [ ] **Claude + Dono:** teste de imagens geradas por IA em um trecho do piloto, se aprovado (decisão 7).
 - [ ] **Claude:** biblioteca de cenas reutilizáveis (número grande, gráfico de barras, linha do tempo, documento, tabela, comparação em escala).
 - [ ] **Claude:** formato horizontal (1920x1080) com a mesma identidade.
 - [ ] **Claude:** roteiro marcado → lista de cenas → vídeo, com os tempos vindos da transcrição.

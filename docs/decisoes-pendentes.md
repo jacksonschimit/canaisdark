@@ -89,6 +89,25 @@ Os três primeiros têm formatos diferentes de propósito: uma queda, uma recupe
 - Grêmio: [Lance, o rebaixamento](https://www.lance.com.br/brasileirao/gremio-vence-o-atletico-mg-mas-nao-evita-o-terceiro-rebaixamento-a-serie-b-do-brasileirao-de-sua-historia.html) · [Lance, Douglas Costa](https://www.lance.com.br/gremio/douglas-costa-nao-decola-convive-com-lesoes-polemicas-e-amarga-rebaixamento-na-volta-ao-gremio.html) · [Lance, sete erros](https://www.lance.com.br/gremio/sete-erros-determinantes-para-o-rebaixamento-do-gremio.html)
 - São Paulo: [Band, auditoria](https://www.band.com.br/esportes/gestao-casares-nao-explicou-r-7-milhoes-em-saques-da-presidencia-do-sao-paulo-diz-auditoria-202603261036) · [Super Rádio Tupi, renúncia](https://www.tupi.fm/esportes/renuncia-de-julio-casares-no-sao-paulo-futebol-clube-expos-disputas-internas-e-falhas-de-comunicacao/)
 
+## 7. Imagens geradas por IA nos vídeos (27/11/2026)
+
+Origem: vídeo do X analisado em `docs/avaliacao-video-claude-higgsfield.md`.
+
+| | Opção | A favor | Contra |
+|---|---|---|---|
+| **A** | **Testar em um trecho do piloto antes de assinar** | Responde à crítica de "só número e gráfico" com estádio, torcida, vestiário. Decide com o vídeo na mão | Exige criar conta; o teste pode já custar o primeiro mês |
+| B | Assinar o Higgsfield e usar em todo vídeo | Mais imagem, mais rápido | Primeiro gasto fixo antes de saber se fica bom e com cara própria |
+| C | Não usar imagem de IA | Custo zero, risco zero | O visual continua dependendo de gráfico, escudo e animação desenhada em código |
+
+**Recomendação: A**, com as regras do documento de avaliação (estilo ilustrado próprio, nunca rosto de pessoa real). Não depende de pressa: só faz diferença quando o piloto estiver sendo montado.
+
+## 8. Comandos do projeto para cada etapa
+
+Proposta: criar `/pesquisar`, `/roteiro`, `/cenas`, `/montar` e `/cortes` no repositório (detalhe no documento de avaliação).
+
+- **A (recomendado):** aprovar e construir junto com o piloto, testando cada comando no vídeo do Cruzeiro.
+- B: só depois de o piloto estar publicado.
+
 ## Com o dono, sem opção do Claude
 
 - Nome do canal e cores.
