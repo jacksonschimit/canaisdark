@@ -108,6 +108,14 @@ Proposta: criar `/pesquisar`, `/roteiro`, `/cenas`, `/montar` e `/cortes` no rep
 - **A (recomendado):** aprovar e construir junto com o piloto, testando cada comando no vídeo do Cruzeiro.
 - B: só depois de o piloto estar publicado.
 
+## 9. Tirar trabalho do dono (27/11/2026)
+
+Detalhe em `docs/automacao-do-dono.md`.
+
+- **A (recomendado):** aprovar o modelo de "aprovar por exceção" e a ordem de construção: corte automático de erros e teleprompter primeiro; Zernio em teste quando o canal existir, com conta de teste antes.
+- B: aprovar, mas testar o Zernio já, com uma conta de teste, antes do canal existir.
+- C: incluir também a voz clonada do próprio dono. Não recomendo agora: contraria a regra do projeto e aumenta o risco de o canal ser lido como produção automática.
+
 ## Com o dono, sem opção do Claude
 
 - Nome do canal e cores.

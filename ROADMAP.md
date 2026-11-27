@@ -36,7 +36,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 - [x] **Claude:** propor o plano do canal: formato do vídeo, cortes, embalagem, semana de produção, fila de temas (`docs/plano-do-canal.md`).
 - [x] **Claude:** levar ao dono as decisões com opções e recomendação (`docs/decisoes-pendentes.md`).
 - [x] **Claude:** avaliar o vídeo do X sobre Claude + Higgsfield + Remotion (`docs/avaliacao-video-claude-higgsfield.md`).
-- [ ] **Dono:** responder as decisões 1 a 8 (`docs/decisoes-pendentes.md`); definir nome e cores.
+- [x] **Claude:** mapear o que ainda depende do dono e propor automações (`docs/automacao-do-dono.md`).
+- [ ] **Dono:** responder as decisões 1 a 9 (`docs/decisoes-pendentes.md`); definir nome e cores.
 - [ ] **Dono + Claude:** analisar o Peleja e os canais parecidos listados em `docs/referencias.md`.
 - [ ] **Claude:** reescrever o roteiro do Cruzeiro na estrutura do plano, com ficha e "valeu a pena?" para cada personagem.
 
@@ -49,6 +50,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 
 ## Fase 3 — Pipeline do vídeo longo
 
+- [ ] **Claude:** corte automático de erros na gravação (fica a última tentativa de cada frase) e teleprompter.
+- [ ] **Claude:** checagem com duas fontes por número e lista de pontos de atenção para o dono.
 - [ ] **Claude:** comandos do projeto para cada etapa (`/pesquisar`, `/roteiro`, `/cenas`, `/montar`, `/cortes`), se aprovados (decisão 8).
 - [ ] **Claude + Dono:** teste de imagens geradas por IA em um trecho do piloto, se aprovado (decisão 7).
 - [ ] **Claude:** biblioteca de cenas reutilizáveis (número grande, gráfico de barras, linha do tempo, documento, tabela, comparação em escala).
@@ -86,6 +89,9 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 - [ ] **Claude:** revisão mensal: o que funcionou, o que muda nos próximos roteiros.
 
 ## Fase 8 — Mais automação
+
+- [ ] **Claude:** tarefas agendadas que rodam a semana e avisam o dono no celular.
+- [ ] **Dono + Claude:** testar o Zernio com uma conta de teste antes de conectar o canal.
 
 - [ ] **Claude:** pesquisar e testar publicação por API (YouTube, depois Instagram e TikTok), incluindo cota e auditoria do projeto.
 - [ ] **Claude:** agendamento automático dos cortes.

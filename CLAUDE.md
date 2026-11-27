@@ -23,7 +23,7 @@ A automação serve à produção, nunca substitui a autoria. O YouTube desmonet
 
 ## Como o dono e o Claude dividem o trabalho
 
-O Claude pesquisa e traz opções com recomendação; o dono decide e grava. Não devolver ao dono uma pergunta aberta ("qual tema você quer?"): levar de duas a quatro opções, com prós, contras e uma recomendação. Decisões em aberto ficam em `docs/decisoes-pendentes.md`.
+O Claude pesquisa e traz opções com recomendação; o dono decide e grava. Não devolver ao dono uma pergunta aberta ("qual tema você quer?"): levar de duas a quatro opções, com prós, contras e uma recomendação. Decisões em aberto ficam em `docs/decisoes-pendentes.md`. O alvo é o dono aprovar por exceção: a máquina prepara e avisa, e ele só entra para vetar, gravar e conferir os pontos de atenção (`docs/automacao-do-dono.md`).
 
 ## Decisões já tomadas (não reabrir)
 
