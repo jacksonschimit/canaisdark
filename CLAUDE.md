@@ -69,6 +69,14 @@ Em `roteiros/NNN-tema/roteiro.md`, o texto narrado fica **entre a primeira e a s
 4. Áudio final em `video/public/`; palavras em `video/src/cortes/<corte>.palavras.json`, com o texto revisado à mão (nomes próprios, pontuação).
 5. As cenas e a legenda usam `marca("palavra")` para entrar no momento em que a palavra é dita.
 
+## Comandos do projeto (`.claude/skills/`)
+
+Uma etapa por comando. O dono pode chamar pelo nome; o Claude também os usa por conta própria.
+
+- `/pesquisar`: pesquisa o tema com duas fontes por número, fichas dos personagens, três ganchos e a lista de pontos de atenção → `roteiros/NNN-tema/pesquisa.md`.
+- `/roteiro`: roteiro de 10 a 12 minutos a partir da pesquisa, no formato do teleprompter, com títulos, capa, cortes e descrição → `roteiros/NNN-tema/roteiro.md`.
+- A construir: `/cenas`, `/montar`, `/cortes`.
+
 ## Como renderizar
 
 ```bash

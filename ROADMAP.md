@@ -55,7 +55,9 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 - [x] **Claude:** corte automático de erros na gravação (`ferramentas/limpar_tentativas.py`, testado com gravação simulada) e teleprompter (`ferramentas/teleprompter.html`).
 - [ ] **Dono:** testar o teleprompter e o jeito novo de gravar (errou, repete a frase e segue) na próxima gravação.
 - [ ] **Claude:** checagem com duas fontes por número e lista de pontos de atenção para o dono.
-- [ ] **Claude:** comandos do projeto para cada etapa (`/pesquisar`, `/roteiro`, `/cenas`, `/montar`, `/cortes`), se aprovados (decisão 8).
+- [x] **Claude:** comandos `/pesquisar` e `/roteiro` (`.claude/skills/`).
+- [ ] **Claude:** testar `/pesquisar` e `/roteiro` no Cruzeiro (piloto) e ajustar.
+- [ ] **Claude:** comandos `/cenas`, `/montar` e `/cortes`.
 - [ ] **Claude + Dono:** teste de imagens geradas por IA em um trecho do piloto, se aprovado (decisão 7).
 - [ ] **Claude:** biblioteca de cenas reutilizáveis (número grande, gráfico de barras, linha do tempo, documento, tabela, comparação em escala).
 - [ ] **Claude:** formato horizontal (1920x1080) com a mesma identidade.
