@@ -4,7 +4,7 @@ Atualizada em 27/11/2026, com a decisão 6 do dono. Cada vídeo segue `docs/plan
 
 | # | Vídeo | Estado | Observação |
 |---|---|---|---|
-| 1 | Cruzeiro: de bicampeão a rebaixado | Roteiro v1; reescrever na estrutura nova | Piloto |
+| 1 | Cruzeiro: de bicampeão a rebaixado | Pesquisa e roteiro v2 prontos (27/11/2026); aguardando o dono conferir os pontos de atenção | Piloto |
 | 2 | Flamengo: da dívida de R$ 750 milhões ao topo | Pesquisa inicial | Espelho do piloto |
 | 3 | Memphis no Corinthians: valeu a pena? | Pesquisa inicial | Se o Corinthians cair em 2/12, o episódio ganha peso: o salário dele contra a receita da Série B |
 | 4 | **O grande que caiu em 2026: quanto custa a queda** | Esperando o fim do campeonato (2/12/2026) | Novo (pedido do dono). Ver abaixo |

@@ -58,7 +58,7 @@ Em `roteiros/NNN-tema/roteiro.md`, o texto narrado fica **entre a primeira e a s
 - `roteiros/NNN-tema/`: roteiro e fontes de cada vídeo.
 - `video/`: projeto Remotion (animações). Tema visual em `video/src/estilo/tema.ts` (a cor `clube` muda a cada episódio); escudo e moeda em `video/src/componentes/Simbolos.tsx`; cada corte tem um arquivo de dados (falas, tempos, números) separado do arquivo de animação.
 - `demos/`: vídeos de demonstração renderizados.
-- `ferramentas/`: scripts do pipeline de áudio. `tratar_audio.sh` (limpa e nivela a gravação), `transcrever.py` (Whisper, tempo por palavra; precisa de `pip install faster-whisper`), `aplicar_cortes.py` (remove erros de fala e ajusta os tempos), `limpar_tentativas.py` (acha as frases repetidas na gravação e fica com a última tentativa), `teleprompter.html` (abrir no navegador do celular ou do computador para gravar).
+- `ferramentas/`: scripts do pipeline de áudio. `tratar_audio.sh` (limpa e nivela a gravação), `transcrever.py` (Whisper, tempo por palavra; precisa de `pip install faster-whisper`), `aplicar_cortes.py` (remove erros de fala e ajusta os tempos), `limpar_tentativas.py` (acha as frases repetidas na gravação e fica com a última tentativa), `teleprompter.html` (abrir no navegador do celular ou do computador para gravar), `conferir_roteiro.py` (tamanho, posição da virada e números sem fonte de um roteiro).
 - `gravacoes/brutas/`: narrações originais do dono. As tratadas são geradas de novo pelos scripts e não vão para o git.
 
 ## Da gravação ao vídeo

@@ -56,7 +56,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 - [ ] **Dono:** testar o teleprompter e o jeito novo de gravar (errou, repete a frase e segue) na próxima gravação.
 - [ ] **Claude:** checagem com duas fontes por número e lista de pontos de atenção para o dono.
 - [x] **Claude:** comandos `/pesquisar` e `/roteiro` (`.claude/skills/`).
-- [ ] **Claude:** testar `/pesquisar` e `/roteiro` no Cruzeiro (piloto) e ajustar.
+- [x] **Claude:** testar `/pesquisar` e `/roteiro` no Cruzeiro: pesquisa e roteiro v2 prontos; conferência virou programa (`ferramentas/conferir_roteiro.py`).
+- [ ] **Dono:** conferir os pontos de atenção do roteiro v2 do Cruzeiro e escolher o título.
 - [ ] **Claude:** comandos `/cenas`, `/montar` e `/cortes`.
 - [ ] **Claude + Dono:** teste de imagens geradas por IA em um trecho do piloto, se aprovado (decisão 7).
 - [ ] **Claude:** biblioteca de cenas reutilizáveis (número grande, gráfico de barras, linha do tempo, documento, tabela, comparação em escala).

@@ -76,9 +76,12 @@ Marcações `[VISUAL: ...]`: descreva o quadro do canal (ficha do personagem, va
 
 ## Conferências antes de entregar
 
-1. Conte as palavras narradas (só o trecho entre os `---`, sem linhas `[VISUAL` e sem títulos). Fora de 1.500 a 1.800: ajuste.
-2. Confira que todo número tem marca de fonte.
-3. Confira que a seção da virada começa entre 55% e 65% do texto.
+Rode `python3 ferramentas/conferir_roteiro.py roteiros/NNN-tema/roteiro.md` e corrija até sair OK. Ele confere:
+1. palavras narradas entre 1.500 e 1.800;
+2. a seção da virada (o título dela precisa ter a palavra "virada") começando entre 55% e 65%;
+3. frases com número sem marca de fonte (conta feita a partir de números já citados pode ficar).
+
+Se faltar texto, aprofunde o futebol (o auge e os personagens), não o dinheiro. Foi o que funcionou no piloto.
 
 ## Ao terminar
 

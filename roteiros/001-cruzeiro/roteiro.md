@@ -1,197 +1,260 @@
-# Roteiro piloto — Como o Cruzeiro foi de bicampeão a quebrado
+# Roteiro — Como o Cruzeiro foi de bicampeão a rebaixado
 
-**Versão:** 1 (rascunho para revisão)
-**Duração estimada:** 9 a 10 minutos (cerca de 1.400 palavras narradas)
-**Título sugerido:** Como o Cruzeiro foi de bicampeão a quebrado em 12 meses
-**Títulos alternativos:**
-- O clube que ganhou tudo e quebrou no ano seguinte
-- R$ 803 milhões: a conta que rebaixou o Cruzeiro
-
-**Como ler:** o texto normal é o que você narra. As linhas `[VISUAL: ...]` são instruções de imagem, não se lê.
-Os números entre colchetes, como [F1], apontam para a fonte no fim do arquivo.
-Reescreva as frases para o seu jeito de falar; o que não pode mudar são os números e as datas.
+**Versão:** 2 (feita com `/pesquisar` e `/roteiro` em 27/11/2026) · **Palavras narradas:** 1585 · **Duração estimada:** cerca de 10 a 11 minutos
+**Pesquisa:** `pesquisa.md`, na mesma pasta. As marcas [P1], [P2]... apontam para as fontes de lá.
+**Títulos (escolher um):**
+- A: Como o Cruzeiro ganhou tudo e quebrou no ano seguinte
+- B: O título que quebrou o Cruzeiro
+- C: R$ 803 milhões: a conta que rebaixou o Cruzeiro
+**Capa:** escudo do Cruzeiro rachado ao meio; de um lado a taça, do outro "-803 MI"
 
 ---
 
-## 1. Gancho (0:00 – 0:40)
+## 1. Gancho
 
-[VISUAL: tela preta. Número grande surgindo: "2018". Troféu. Corte seco para "2019" e uma seta para baixo.]
+[VISUAL: tela escura. Taça da Copa do Brasil acende. Texto: "17 de outubro de 2018".]
 
-Em outubro de 2018, o Cruzeiro levantou a Copa do Brasil pela segunda vez seguida. Era o maior campeão da história do torneio.
+Em outubro de 2018, o Cruzeiro ganhou a Copa do Brasil pela segunda vez seguida. Virou o maior campeão da história do torneio. [P1] [P3]
 
-Catorze meses depois, o mesmo clube estava rebaixado pela primeira vez em quase cem anos de história, com uma dívida de oitocentos e três milhões de reais. [F3]
+[VISUAL: corte seco. "8 de dezembro de 2019". A taça escurece. Escudo desce na tabela.]
 
-E o pior ainda nem tinha começado. Porque na Série B, o Cruzeiro ia largar com seis pontos a menos, punido pela FIFA por causa de uma dívida que cabia no salário de poucos meses de um jogador. [F4]
+Catorze meses depois, estava na Série B. Pela primeira vez na história. Com oitocentos e três milhões de reais de dívida. [P4] [P13]
 
-Como um clube ganha tudo e quebra no ano seguinte? A resposta não está no campo. Está no balanço.
+E tem um detalhe nessa história que pouca gente lembra. O homem que é dono do Cruzeiro hoje já estava lá naquela época. Não na arquibancada. Na fila dos credores. [P28]
+
+Como um time ganha tudo e quebra no ano seguinte? A resposta não está no campo. Está no balanço.
 
 [VISUAL: título do vídeo.]
 
-## 2. O clube que não caía (0:40 – 1:40)
+## 2. O auge
 
-[VISUAL: linha do tempo com os títulos: 2013, 2014, 2017, 2018.]
+[VISUAL: linha do tempo do canal: 2013, 2014, 2017, 2018, cada ano com a taça acendendo.]
 
-Para entender o tamanho da queda, você precisa lembrar onde o Cruzeiro estava.
+Pra entender o tamanho da queda, você precisa lembrar onde o Cruzeiro estava.
 
-Brasileirão de 2013. Brasileirão de 2014. Copa do Brasil de 2017. Copa do Brasil de 2018. Quatro títulos nacionais em seis anos.
+Brasileiro de 2013. Brasileiro de 2014. Dois seguidos. Aí vem a Copa do Brasil de 2017, contra o Flamengo, decidida no pênalti. Quem bate o último? Thiago Neves. [P18]
 
-E tinha um orgulho que a torcida repetia sempre: o Cruzeiro era um dos poucos grandes do Brasil que nunca tinha sido rebaixado.
+E em 2018, de novo. Final contra o Corinthians. Um a zero no Mineirão, gol do Thiago Neves. Dois a um em Itaquera, gols de Robinho e Arrascaeta. [P1] [P2]
 
-Só que tem uma frase de um analista de finanças do futebol que resume essa época: os títulos mascararam a má administração. [F6]
+Seis Copas do Brasil. Ninguém tinha mais. E o Cruzeiro virou o primeiro clube a ganhar duas seguidas. [P3]
 
-Enquanto a torcida comemorava, a conta crescia.
+E não era um time de um jogador só. Tinha goleiro de Seleção, zagueiro de Seleção, meia de Seleção, centroavante de Seleção. O Mineirão enchia. O Cruzeiro era, em campo, um dos times mais fortes do país.
 
-## 3. A conta que ninguém olhava (1:40 – 3:10)
+E a torcida tinha um orgulho que repetia sempre: o Cruzeiro era um dos poucos grandes do Brasil que nunca tinha caído.
 
-[VISUAL: gráfico de barras animado da dívida: R$ 384 mi → R$ 520 mi → R$ 803 mi.]
+Guarda essa informação.
 
-Olha esses números.
+## 3. A conta
 
-No começo de 2018, a dívida do Cruzeiro era de trezentos e oitenta e quatro milhões de reais. No fim daquele mesmo ano, ano de título, já era de quinhentos e vinte milhões. Cento e trinta e seis milhões a mais, em doze meses. [F2]
+[VISUAL: quadro "a conta do clube". Barra da dívida crescendo: R$ 384 mi → R$ 520 mi.]
 
-Como isso acontece com um time campeão?
+Porque enquanto a torcida comemorava, a conta crescia.
 
-É simples, e vale para qualquer empresa: o clube gastava mais do que arrecadava. Montar um elenco para ganhar títulos custa caro. Salários altos, contratações, comissões. E quando o dinheiro que entra não paga o que sai, você cobre a diferença com empréstimo, com adiantamento de receita e com conta atrasada.
+No começo de 2018, a dívida do Cruzeiro era de trezentos e oitenta e quatro milhões de reais. No fim daquele mesmo ano, o ano do título, já era de quinhentos e vinte milhões. [F2 do v1] [P12]
 
-[VISUAL: animação simples de "receita" e "despesa" como duas colunas, a despesa passando a receita.]
+Cento e trinta e seis milhões a mais. Em doze meses. Ganhando. [P12]
 
-Adiantar receita é pegar hoje o dinheiro que você só ia receber no ano que vem. Resolve o mês. Mas no ano seguinte, aquele dinheiro não existe mais.
+E o prejuízo daquele ano, depois que o balanço foi revisado, ficou em setenta e três milhões de reais. Ou seja: o Cruzeiro gastou setenta e três milhões a mais do que ganhou justamente no ano em que levantou a taça. [P13]
 
-É o cheque especial. Funciona enquanto você continua ganhando. No dia em que a receita cai, tudo desaba de uma vez.
+Como isso acontece? Do jeito mais simples possível: o clube gastava mais do que arrecadava. Montar um time pra ganhar tudo custa caro. Salário alto, contratação, comissão. E quando o dinheiro que entra não paga o que sai, você cobre com empréstimo, com conta atrasada e com dinheiro que ainda nem chegou.
 
-E a receita ia cair.
+[VISUAL: duas colunas, "entra" e "sai". A coluna "sai" passa a outra.]
 
-## 4. A denúncia (3:10 – 4:30)
+E isso não é força de expressão. Olha o caso do Arrascaeta.
 
-[VISUAL: data na tela: "maio de 2019". Manchetes de jornal estilizadas, sem usar imagem da TV.]
+[VISUAL: ficha do personagem — Arrascaeta. Escudos: Defensor, Cruzeiro, Flamengo. Posição no campinho: meia.]
 
-Em maio de 2019, uma reportagem do Fantástico, da TV Globo, colocou o Cruzeiro nas páginas policiais.
+O melhor jogador do time. Fez o gol do título em 2018. Em janeiro de 2019, foi vendido para o Flamengo, no maior negócio do futebol brasileiro até então. [P17]
 
-A reportagem apontou negociações de jogadores com empresários que não eram cadastrados na CBF, e a cessão de direitos de atletas da base. Segundo a apuração, o clube teria cedido parte dos direitos de jogadores a um empresário de fora do futebol para quitar uma dívida de cerca de dois milhões de reais. [F1]
+Só que o Cruzeiro colocou esse dinheiro no balanço de 2018. Antes de a venda acontecer. A auditoria aprovou as contas, mas fez uma ressalva justamente por causa disso. [P12]
 
-A reportagem também citou pagamentos de mais de três milhões de reais ao então vice-presidente de futebol, autorizados por ele mesmo. [F1]
+E tem mais: parte do dinheiro do Arrascaeta já tinha dono antes de chegar. Um patrocinador tinha direito a uma fatia da venda. O nome dele você vai ouvir de novo no fim deste vídeo. [P28]
 
-A Polícia Civil de Minas Gerais abriu investigação. [F1]
+[VISUAL: quadro "valeu a pena?". Flamengo: "sim". Cruzeiro: "dinheiro contado e já comprometido".]
 
-[VISUAL: texto na tela: "Os dirigentes citados negaram irregularidades." — CONFERIR antes de publicar.]
+Se você está gostando de entender o futebol por esse lado, se inscreve no canal. Toda semana tem uma história dessas. Agora vem a parte dos contratos.
 
-Aqui é importante separar as coisas: ser investigado não é ser condenado. O que dá para afirmar, sem medo de errar, é o efeito que isso teve. O clube entrou em guerra interna no meio do campeonato, com o caixa vazio e os salários atrasando.
+## 4. Os personagens
 
-E um time com salário atrasado e diretoria em crise joga como você imagina.
+[VISUAL: ficha do personagem — Fred. Escudos: Fluminense, Atlético-MG, Cruzeiro. Posição: centroavante.]
 
-## 5. A queda (4:30 – 5:40)
+Começa pelo Fred. Centroavante de Seleção, ídolo do Fluminense. E vinha do Atlético, o maior rival. [P25]
 
-[VISUAL: tabela do Brasileirão 2019 com o Cruzeiro descendo posições. Data: "8 de dezembro de 2019".]
+O Cruzeiro trouxe o Fred para 2018 pagando oitocentos mil reais por mês. [P25] E o contrato com o Atlético tinha uma cláusula: se ele fosse para o Cruzeiro, alguém teria que pagar uma multa de dez milhões de reais. A Justiça desportiva mandou pagar. [P26] [P27]
 
-O Cruzeiro passou o segundo semestre de 2019 trocando de técnico e descendo na tabela.
+E em campo? O Fred rompeu os ligamentos do joelho e perdeu boa parte justamente de 2018, o ano do título. [P25]
 
-Na última rodada, em casa, no Mineirão, precisava vencer o Palmeiras. Perdeu. [F5]
+[VISUAL: quadro "valeu a pena?". "R$ 800 mil × 12 = R$ 9,6 mi" + "multa R$ 10 mi" ao lado de "poucos jogos em 2018".]
 
-Pela primeira vez na história, o Cruzeiro estava na Série B.
+Faz a conta comigo. Oitocentos mil por mês dá quase dez milhões por ano. Some a multa de dez milhões. Perto de vinte milhões de reais por um centroavante que quase não jogou no ano do título.
 
-O presidente renunciou pouco depois. [F1]
+No ano seguinte ele voltou a fazer gol. Só que o ano seguinte é o ano da queda.
 
-E aí veio o balanço de 2019, o documento que mostra a fotografia real do clube.
+[VISUAL: ficha do personagem — Thiago Neves. Escudos: Fluminense, Al Hilal, Al Jazira, Cruzeiro. Posição: meia.]
 
-[VISUAL: dois números grandes na tela: "Prejuízo em 2019: R$ 394 milhões" e "Dívida: R$ 803 milhões".]
+Depois, o Thiago Neves. Esse entregou em campo: pênalti do título em 2017, gol na final de 2018. [P18]
 
-Prejuízo de trezentos e noventa e quatro milhões de reais em um único ano. Dívida total de oitocentos e três milhões. [F3]
+Mas a chegada dele também virou processo. O Al Jazira, o clube árabe de onde ele veio, foi à FIFA cobrar nove milhões de euros pela saída. No fim, houve acordo, e o Cruzeiro não precisou pagar. [P18b] [P19b]
 
-A dívida tinha mais que dobrado em dois anos. Um estudo da época chamou as finanças do Cruzeiro em 2019 de as piores da história do futebol brasileiro. [F7]
+Repara no padrão. O time era caro, os contratos eram complicados, e cada contratação trazia uma conta pendurada.
 
-## 6. O efeito dominó (5:40 – 7:00)
+Em campo, o Cruzeiro tinha um time de Seleção. No escritório, tinha uma pilha de processos e de parcelas. E nenhum dos dois aparecia na foto da taça. A torcida via o troféu. Ninguém olhava a gaveta.
 
-[VISUAL: peças de dominó caindo, cada uma com um rótulo: "TV", "patrocínio", "bilheteria", "FIFA".]
+[VISUAL: ficha do personagem — Denílson. Escudos: São Paulo, Arsenal, Al Wahda, Cruzeiro. Posição: volante.]
+
+E tem um personagem menor nessa lista que vai custar mais caro que todos. O volante Denílson. Ex-Arsenal, campeão da Sul-Americana pelo São Paulo. Nome de peso. [P30]
+
+Ele chegou emprestado do Al Wahda, dos Emirados Árabes, em 2016. Vindo de uma cirurgia no joelho. [P30]
+
+Pelo Cruzeiro, entrou em campo poucas vezes. As fontes falam em duas a cinco partidas. [P20] [P21]
+
+O empréstimo custava oitocentos e cinquenta mil euros. E o Cruzeiro não pagou. [P19] [P20]
+
+Era pra ser um reforço de segundo semestre. Virou uma conta esquecida numa gaveta. E essa gaveta ia ser aberta quatro anos depois, no pior momento possível.
+
+Guarda esse nome também. Ele volta.
+
+## 5. A virada
+
+[VISUAL: data na tela: "maio de 2019". Manchetes estilizadas, sem imagem de TV.]
+
+Maio de 2019. Uma reportagem do Fantástico coloca o Cruzeiro nas páginas policiais. [P5]
+
+A reportagem apontou negociações de jogadores com empresários não registrados e pagamentos à diretoria. A Polícia Civil abriu investigação. [P5] [P6]
+
+Mais de um ano depois, em 2020, a polícia indiciou o então presidente, Wagner Pires de Sá, o vice de futebol, Itair Machado, e outro dirigente. O Ministério Público denunciou os três à Justiça. [P6]
+
+[VISUAL: texto na tela: "Os ex-dirigentes negam as acusações. O processo criminal ainda não foi julgado."]
+
+E aqui é importante ser justo. Até hoje esse processo criminal não foi julgado. Uma outra investigação, sobre os contratos de jogadores, não viu crime. [P7] [P8] E o Itair se defendeu com uma frase que ficou famosa: "meu erro foi ganhar títulos". [P7]
+
+O que dá pra afirmar é o efeito. O Cruzeiro entrou no segundo semestre de 2019 em guerra interna, trocando de técnico, com salário atrasando.
+
+[VISUAL: tabela do Brasileiro de 2019. O escudo do Cruzeiro descendo rodada a rodada.]
+
+Oito de dezembro de 2019. Última rodada. Mineirão. O Cruzeiro precisava ganhar do Palmeiras e torcer.
+
+Perdeu de dois a zero. Gols de Zé Rafael e Dudu. Terminou em décimo sétimo, três pontos atrás do Ceará. [P4] [P4b]
+
+No fim do jogo, cadeiras voaram da arquibancada, e o juiz encerrou a partida antes do tempo. [P4b]
+
+O clube que nunca tinha caído estava na Série B.
+
+[VISUAL: dois números grandes: "Prejuízo em 2019: R$ 394 milhões" e "Dívida: R$ 803 milhões".]
+
+E aí veio o balanço de 2019. Prejuízo de trezentos e noventa e quatro milhões de reais em um ano. Dívida de oitocentos e três milhões. [P13] [P14]
+
+## 6. O efeito dominó
+
+[VISUAL: peças de dominó caindo, uma por rótulo: "TV", "patrocínio", "bilheteria", "FIFA".]
 
 Agora vem a parte que explica por que cair é tão caro.
 
-Quando um clube é rebaixado, a despesa continua igual. Os contratos dos jogadores não diminuem porque o time caiu. Mas a receita despenca: a cota de televisão da Série B é uma fração da Série A, o patrocínio vale menos, o estádio enche menos.
+Quando o clube cai, a receita despenca. A cota de TV da Série B é uma fração da Série A, o patrocínio vale menos, o estádio enche menos. Mas os contratos continuam valendo.
 
-Ou seja: a dívida é de Série A, e a receita é de Série B.
+A dívida é de Série A. A receita é de Série B.
 
-E tinha mais. Em 2016, o Cruzeiro pegou emprestado um volante de um clube dos Emirados Árabes, o Al Wahda. E não pagou. A dívida era de oitocentos e cinquenta mil euros, pouco mais de cinco milhões de reais na época. [F4]
+Segundo o próprio clube, a folha do elenco, que era de dezesseis milhões de reais por mês, teve que cair para três. [P11] Desmontar o time inteiro.
 
-O Al Wahda foi à FIFA. E a FIFA puniu: o Cruzeiro começou a Série B de 2020 com seis pontos negativos. [F4]
+[VISUAL: escudo do Al Wahda. Seta até o símbolo da FIFA. Régua de pontos: o escudo do Cruzeiro cai até -6.]
 
-[VISUAL: tabela da Série B com "Cruzeiro: -6".]
+E lembra do Denílson? O Al Wahda foi à FIFA cobrar o empréstimo. E a FIFA puniu: o Cruzeiro começou a Série B de 2020 com seis pontos negativos. [P19] [P20]
 
-Pensa nisso. Um clube que devia oitocentos milhões foi punido por não pagar cinco. Não era falta de vontade. Era falta de caixa.
+[VISUAL: quadro "valeu a pena?" — Denílson: "€ 850 mil" ÷ "2 a 5 jogos" = "no mínimo € 170 mil por jogo". Embaixo: "-6 pontos".]
 
-O resultado: o Cruzeiro não subiu em 2020. Não subiu em 2021. Ia para o terceiro ano seguido na segunda divisão.
+Pensa nisso. Um volante que quase não jogou custou seis pontos.
 
-## 7. O Fenômeno (7:00 – 8:20)
+E não era só ele. O clube tinha dezenas de milhões em dívidas na FIFA. [P31] Não pagou porque não tinha caixa.
 
-[VISUAL: data: "18 de dezembro de 2021". Silhueta de um camisa 9. Números: "90%" e "R$ 400 milhões".]
+Resultado: não subiu em 2020. Não subiu em 2021. Ia para o terceiro ano seguido na Série B. [P23]
 
-Em dezembro de 2021, apareceu um comprador. E não era qualquer um.
+## 7. O desfecho
 
-Ronaldo Fenômeno, que começou a carreira justamente no Cruzeiro, anunciou a compra de noventa por cento do futebol do clube, com a promessa de investir quatrocentos milhões de reais ao longo dos anos. [F8]
+[VISUAL: data: "dezembro de 2021". Silhueta de um camisa 9, sem rosto. Números: "90%" e "R$ 400 milhões".]
 
-Isso só foi possível por causa de uma lei nova, de 2021, que permite que um clube transforme o futebol em empresa: a SAF, Sociedade Anônima do Futebol. O clube antigo continua existindo, fica com uma parte menor, e a empresa nova toca o futebol com dono, meta e cobrança.
+Em dezembro de 2021, aparece um comprador. Ronaldo Fenômeno, que começou a carreira justamente no Cruzeiro. Compra noventa por cento do futebol do clube, com compromissos em torno de quatrocentos milhões de reais. [F8 do v1]
 
-O que Ronaldo fez foi o que qualquer consultor faria numa empresa quebrada: cortou custo. Saíram os salários altos, entrou um elenco barato. A torcida reclamou.
+Isso só foi possível por uma lei de 2021 que deixa o clube transformar o futebol em empresa: a SAF, Sociedade Anônima do Futebol.
 
-[VISUAL: troféu da Série B, "2022".]
+E o Ronaldo fez o que qualquer gestor faria numa empresa quebrada. Cortou custo.
 
-Em 2022, com esse time barato, o Cruzeiro foi campeão da Série B e voltou para a primeira divisão. [F9]
+[VISUAL: troféu da Série B, "2022". Números: "78 pontos", "+13".]
 
-E em abril de 2024, Ronaldo vendeu a sua parte para o empresário Pedro Lourenço, dono de uma rede de supermercados de Minas, num negócio em torno de seiscentos milhões de reais. [F10]
+Em 2022, com um time barato, o Cruzeiro foi campeão da Série B. Setenta e oito pontos, treze à frente do segundo colocado, acesso garantido com sete rodadas de antecedência. [P23] [P23b]
 
-## 8. A lição e o fecho (8:20 – 9:30)
+[VISUAL: "29 de abril de 2024". Dois cartões: Ronaldo → Pedro Lourenço. "cerca de R$ 600 milhões".]
 
-[VISUAL: de volta ao gráfico da dívida, agora com a linha continuando até 2025.]
+Em abril de 2024, o Ronaldo vendeu sua parte por cerca de seiscentos milhões de reais, em parcelas ao longo de dez anos. [P22]
 
-Então o Cruzeiro foi salvo? Calma.
+Vendeu pra quem? Pedro Lourenço. Dono do Supermercados BH.
 
-O balanço de 2025 mostra uma dívida bruta de um bilhão e trezentos milhões de reais, e um prejuízo de cento e catorze milhões no ano. O dono precisou colocar mais duzentos e sessenta e nove milhões do próprio bolso para fechar a conta. [F11]
+[VISUAL: o patrocinador da história do Arrascaeta reaparece. Texto: "o patrocinador de 2019".]
 
-O clube voltou a ser competitivo. Mas a dívida está maior do que no ano em que ele caiu. A diferença é que agora existe alguém com dinheiro para bancar. Enquanto esse alguém quiser.
+Lembra do patrocinador que tinha direito a uma fatia da venda do Arrascaeta? Era a empresa dele. Em 2019, o Cruzeiro fechou um acordo pra pagar nove milhões de reais em vinte e quatro parcelas ao Supermercados BH. [P28]
 
-E essa é a lição que vale para qualquer negócio, não só para o futebol: título não é lucro. Dá para ganhar tudo e estar quebrando ao mesmo tempo. Quem olha só para a taça não vê o balanço.
+O credor virou dono.
+
+[VISUAL: quadro "a conta do clube", agora com a SAF: "dívida bruta R$ 1,36 bi" e "aporte do dono R$ 269 mi".]
+
+E hoje? O Cruzeiro voltou a brigar lá em cima. Mas o balanço de 2025 da SAF mostra mais de um bilhão de reais em dívida e um prejuízo de cento e catorze milhões no ano. Pra fechar a conta, o dono colocou duzentos e sessenta e nove milhões. [P24]
+
+O time voltou. A conta não foi embora. Só mudou de bolso.
+
+## 8. A lição
+
+[VISUAL: de volta à taça de 2018, agora ao lado do número 803.]
+
+E essa é a lição que vale pra qualquer clube. E pra qualquer negócio. Título não é lucro. Dá pra ganhar tudo e estar quebrando ao mesmo tempo.
+
+E quando a conta chega, quem paga costuma ficar com o clube.
 
 [VISUAL: pergunta na tela.]
 
 Agora me diz nos comentários: qual clube brasileiro você acha que está hoje no mesmo caminho do Cruzeiro de 2018?
 
-Se você gostou dessa história, se inscreve, porque no próximo vídeo eu conto [PRÓXIMO TEMA — a definir].
+[VISUAL: escudo do Flamengo; texto: "o clube que fez o contrário".]
+
+No próximo vídeo, a história ao contrário: o Flamengo, que em 2013 devia mais de setecentos milhões, apertou o cinto e virou a maior potência do continente. Se inscreve pra não perder. [P32]
 
 ---
 
-## Cortes sugeridos para Shorts, Reels e TikTok
+## Cortes verticais
 
-1. **"-6 por causa de 5 milhões"** — a punição da FIFA (seção 6). Gancho: "Esse clube devia 800 milhões e foi punido por não pagar 5."
-2. **"Título não é lucro"** — o gráfico da dívida crescendo em ano de título (seção 3).
-3. **"Dívida de Série A, receita de Série B"** — por que cair é tão caro (seção 6).
-4. **"Ronaldo comprou e vendeu"** — os números da compra e da venda (seção 7).
+1. **"O volante que custou 6 pontos"** — seção 4, de "E tem um personagem menor nessa lista" até "Ele volta", emendando na seção 6, de "E lembra do Denílson?" até "custou seis pontos". Gancho: "Esse volante quase não jogou. E custou seis pontos ao Cruzeiro."
+2. **"O credor virou dono"** — seção 3, de "E tem mais: parte do dinheiro do Arrascaeta" até "no fim deste vídeo", emendando na seção 7, de "Vendeu pra quem?" até "O credor virou dono". Gancho: "O dono do Cruzeiro hoje era credor do clube em 2019."
+3. **"Ganhando e devendo"** — seção 3, de "No começo de 2018" até "Ganhando.". Gancho: "No ano em que foi campeão, o Cruzeiro aumentou a dívida em 136 milhões."
 
----
+## Descrição do vídeo
 
-## A conferir antes de gravar
+Em 2018, o Cruzeiro era o maior campeão da Copa do Brasil. Em 2019, estava na Série B com R$ 803 milhões de dívida. A história do dinheiro por trás da queda, e de quem ficou com o clube.
 
-Estes pontos eu escrevi de memória ou as fontes divergem. Você conhece a história; confirme ou corrija:
+Capítulos (estimados; corrigir depois da gravação):
+0:00 O bicampeão que caiu
+0:40 O auge
+1:40 A conta
+3:00 Os personagens
+5:30 A virada
+7:20 O efeito dominó
+8:40 O desfecho
+10:30 A lição
 
-- [ ] **Placar e data do jogo do rebaixamento:** escrevi 8 de dezembro de 2019, derrota para o Palmeiras no Mineirão. A fonte confirma o adversário e a derrota; a data e o local estão de memória.
-- [ ] **Títulos:** Brasileirão 2013 e 2014, Copa do Brasil 2017 e 2018, e "maior campeão da Copa do Brasil" em 2018 (seis títulos). De memória.
-- [ ] **Mês da final da Copa do Brasil de 2018:** escrevi outubro; daí os "catorze meses" do gancho.
-- [ ] **Campeão da Série B em 2022:** de memória; a busca confirmou só que 2022 foi o terceiro ano na Série B.
-- [ ] **Resposta dos dirigentes à denúncia:** não encontrei o posicionamento deles nem o resultado da investigação (denúncia, absolvição, condenação). Precisa ser pesquisado antes de publicar; não nomeei ninguém no texto narrado de propósito.
-- [ ] **Valor da venda de 2024:** as fontes falam em "em torno de R$ 600 milhões", pagos em parcelas. Mantive o "em torno de".
-- [ ] **Dívida de 2025 x dívida de 2019:** os dois números podem ter sido calculados com critérios diferentes (dívida bruta x outro recorte). A frase "a dívida está maior do que no ano em que ele caiu" precisa dessa ressalva ou de uma checagem no balanço.
-- [ ] **"Salário de poucos meses de um jogador"** no gancho: é força de expressão; se preferir, troque por "pouco mais de cinco milhões de reais".
-- [ ] **Lei da SAF:** Lei 14.193, de 2021. De memória.
+Fontes: lista completa em `pesquisa.md` (colar os links principais aqui na publicação).
+Este vídeo não é recomendação de investimento.
 
----
+## Comentário fixado
+
+Qual clube brasileiro está hoje no mesmo caminho do Cruzeiro de 2018?
+
+## Pontos de atenção que continuam abertos
+
+- [ ] Jogos do Denílson (duas ou cinco): o texto diz "duas a cinco" até você confirmar.
+- [ ] Multa do Fred: a Justiça desportiva mandou pagar [P26][P27], mas uma fonte fala em acordo posterior entre Fred e o Atlético. O texto diz só que mandaram pagar.
+- [ ] Folha de R$ 16 milhões por mês: fonte única; o texto atribui ao clube ("segundo o próprio clube").
+- [ ] "Compromissos em torno de R$ 400 milhões" do Ronaldo e "cerca de R$ 600 milhões" da venda: valores das reportagens; as parcelas citadas não fecham a conta exata.
+- [ ] Títulos brasileiros de 2013 e 2014: de conhecimento geral, sem fonte na pesquisa.
+- [ ] Lei da SAF (Lei 14.193, de 2021): sem fonte na pesquisa; o texto não cita o número.
+- [ ] Resposta dos ex-dirigentes: o texto usa a frase de Itair [P7] e diz que negam. Se quiser, incluir a posição atual da defesa.
 
 ## Fontes
 
-- **[F1]** Denúncia do Fantástico, investigação e renúncia: [Jornal de Brasília](https://jornaldebrasilia.com.br/torcida/cruzeiro-vai-parar-nas-paginas-policiais/) · [O Liberal](https://www.oliberal.com/esportes/policia-civil-de-minas-investiga-transac-es-financeiras-do-cruzeiro-1.147267)
-- **[F2]** Dívida de R$ 384 mi para R$ 520 mi em 2018: [Gazeta Esportiva](https://www.gazetaesportiva.com/times/cruzeiro/balanco-financeiro-do-cruzeiro-retrata-gravidade-da-crise-financeira-do-clube/)
-- **[F3]** Déficit de R$ 394 mi e dívida de R$ 803 mi em 2019: [Jovem Pan](https://jovempan.com.br/esportes/futebol/cruzeiro-deficit-r-394-milhoes-2019-divida-de-r-803-milhoes.html) · [Metrópoles](https://www.metropoles.com/esportes/futebol/antes-da-eleicao-cruzeiro-confirma-divida-de-r-803-milhoes)
-- **[F4]** Punição da FIFA, seis pontos, dívida de 850 mil euros com o Al Wahda: [IstoÉ](https://istoe.com.br/cruzeiro-perde-6-pontos-na-serie-b-por-divida-com-time-dos-emirados-arabes/) · [Goal](https://www.goal.com/br/not%C3%ADcias/cruzeiro-perde-seis-pontos-na-serie-b-entenda-a-punicao-da/1l4sssy2bfd5q1w6j4tym8qcyj)
-- **[F5]** Rebaixamento contra o Palmeiras: [Diário do Litoral](https://www.diariodolitoral.com.br/esportes/cruzeiro-perde-do-palmeiras-e-cai-pela-primeira-vez-para-a-serie-b/)
-- **[F6]** "Títulos mascararam a má administração": [Lance](https://www.lance.com.br/cruzeiro/lance-jogada-titulos-mascararam-administracao-diz-amir-sommogi.html)
-- **[F7]** Estudo sobre as finanças de 2019: [Jornal de Brasília](https://jornaldebrasilia.com.br/torcida/estudo-mostra-que-financas-do-cruzeiro-em-2019-foram-as-piores-da-historia-do-futebol-brasileiro/)
-- **[F8]** Compra por Ronaldo, 90%, R$ 400 mi: [Bloomberg Línea](https://www.bloomberglinea.com.br/2021/12/18/ronaldo-compra-cruzeiro-clube-que-o-revelou-por-r-400-milhoes/) · [CNN Brasil](https://www.cnnbrasil.com.br/business/ronaldo-fenomeno-anuncia-compra-do-cruzeiro/)
-- **[F9]** Balanço da gestão Ronaldo: [Trivela](https://trivela.com.br/brasil/balanco-ronaldo-dono-saf-cruzeiro/)
-- **[F10]** Venda para Pedro Lourenço: [Itatiaia](https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/pedro-lourenco-oficializa-compra-do-cruzeiro-saf-junto-a-ronaldo-veja-detalhes/) · [Lance](https://www.lance.com.br/lancebiz/financas/quanto-ronaldo-vai-receber-pela-venda-da-saf-do-cruzeiro-veja-valores.html)
-- **[F11]** Balanço de 2025, dívida, prejuízo e aporte: [Portal Tela](https://www.portaltela.com/esporte/futebol/2026/05/02/cruzeiro-registra-prejuizo-em-2025-pedro-bh-aporta-r-269-milhoes/)
+As mesmas de `pesquisa.md`. As marcas [F2] e [F8] vêm do roteiro v1 (Gazeta Esportiva e Bloomberg Línea / CNN Brasil), listadas no histórico do git.
