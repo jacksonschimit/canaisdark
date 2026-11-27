@@ -37,7 +37,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 - [x] **Claude:** levar ao dono as decisões com opções e recomendação (`docs/decisoes-pendentes.md`).
 - [x] **Claude:** avaliar o vídeo do X sobre Claude + Higgsfield + Remotion (`docs/avaliacao-video-claude-higgsfield.md`).
 - [x] **Claude:** mapear o que ainda depende do dono e propor automações (`docs/automacao-do-dono.md`).
-- [ ] **Dono:** responder as decisões 1 a 9 (`docs/decisoes-pendentes.md`); definir nome e cores.
+- [x] **Dono:** decisão 9 (aprovar por exceção e ordem de construção): A.
+- [ ] **Dono:** responder as decisões 1 a 8 (`docs/decisoes-pendentes.md`); definir nome e cores.
 - [ ] **Dono + Claude:** analisar o Peleja e os canais parecidos listados em `docs/referencias.md`.
 - [ ] **Claude:** reescrever o roteiro do Cruzeiro na estrutura do plano, com ficha e "valeu a pena?" para cada personagem.
 
@@ -50,7 +51,8 @@ Resultado: provado que o projeto produz vídeo animado com narração, legenda, 
 
 ## Fase 3 — Pipeline do vídeo longo
 
-- [ ] **Claude:** corte automático de erros na gravação (fica a última tentativa de cada frase) e teleprompter.
+- [x] **Claude:** corte automático de erros na gravação (`ferramentas/limpar_tentativas.py`, testado com gravação simulada) e teleprompter (`ferramentas/teleprompter.html`).
+- [ ] **Dono:** testar o teleprompter e o jeito novo de gravar (errou, repete a frase e segue) na próxima gravação.
 - [ ] **Claude:** checagem com duas fontes por número e lista de pontos de atenção para o dono.
 - [ ] **Claude:** comandos do projeto para cada etapa (`/pesquisar`, `/roteiro`, `/cenas`, `/montar`, `/cortes`), se aprovados (decisão 8).
 - [ ] **Claude + Dono:** teste de imagens geradas por IA em um trecho do piloto, se aprovado (decisão 7).

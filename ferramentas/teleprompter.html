@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleprompter</title>
+<style>
+  :root { --fundo: #050816; --texto: #ffffff; --apagado: #9aa8cf; --destaque: #ffc42e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font-family: system-ui, sans-serif; }
+  #preparo { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+  #preparo h1 { font-size: 22px; margin: 0 0 8px; }
+  #preparo p { color: var(--apagado); line-height: 1.5; margin: 0 0 16px; }
+  textarea { width: 100%; height: 45vh; background: #0e1530; color: var(--texto); border: 1px solid #2a3560;
+             border-radius: 10px; padding: 12px; font-size: 16px; }
+  .linha { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+  button, label.botao { background: var(--destaque); color: #1a1200; border: 0; border-radius: 10px; padding: 12px 18px;
+           font-size: 16px; font-weight: 700; cursor: pointer; }
+  button.secundario { background: #1d2750; color: var(--texto); }
+  input[type=file] { display: none; }
+  #palco { display: none; position: fixed; inset: 0; overflow: hidden; }
+  #texto { padding: 45vh 6vw 80vh; font-size: var(--tamanho, 44px); line-height: 1.45; font-weight: 600; }
+  #texto p { margin: 0 0 1.1em; }
+  #guia { position: fixed; left: 0; right: 0; top: 38vh; height: 3px; background: var(--destaque); opacity: .5; pointer-events: none; }
+  #controles { position: fixed; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center;
+               padding: 12px; background: linear-gradient(transparent, rgba(0,0,0,.85)); }
+  #controles button { padding: 9px 12px; font-size: 14px; }
+  #estado { position: fixed; top: 10px; right: 14px; color: var(--apagado); font-size: 14px; }
+</style>
+</head>
+<body>
+<section id="preparo">
+  <h1>Teleprompter do canal</h1>
+  <p>Cole o roteiro ou abra o arquivo <code>.md</code>. Se o arquivo tiver linhas <code>---</code>, só o texto entre a primeira e a segunda é usado. Linhas de imagem (<code>[VISUAL: ...]</code>), títulos e marcas de fonte (<code>[F1]</code>) somem sozinhas.
+  Errou? Repita a frase e siga: a montagem fica com a última tentativa.</p>
+  <textarea id="entrada" placeholder="Cole o roteiro aqui"></textarea>
+  <div class="linha">
+    <label class="botao secundario" for="arquivo" style="background:#1d2750;color:#fff">Abrir arquivo</label>
+    <input type="file" id="arquivo" accept=".md,.txt">
+    <button id="comecar">Começar</button>
+  </div>
+</section>
+
+<section id="palco">
+  <div id="texto"></div>
+  <div id="guia"></div>
+  <div id="estado"></div>
+  <div id="controles">
+    <button id="pausar">Pausar</button>
+    <button class="secundario" id="maisDevagar">Mais devagar</button>
+    <button class="secundario" id="maisRapido">Mais rápido</button>
+    <button class="secundario" id="menor">A−</button>
+    <button class="secundario" id="maior">A+</button>
+    <button class="secundario" id="sair">Sair</button>
+  </div>
+</section>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const ler = (k, padrao) => { try { return localStorage.getItem(k) ?? padrao; } catch (e) { return padrao; } };
+
+  let velocidade = Number(ler("tp-velocidade", 40)); // pixels por segundo
+  let tamanho = Number(ler("tp-tamanho", window.innerWidth < 600 ? 32 : 44));
+  let rodando = false, ultimo = 0, posicao = 0;
+
+  $("entrada").value = ler("tp-roteiro", "");
+  $("arquivo").addEventListener("change", async (e) => {
+    const f = e.target.files[0];
+    if (f) $("entrada").value = await f.text();
+  });
+
+  // Roteiro do canal: o texto narrado fica entre a primeira e a segunda linha "---".
+  const narrado = (bruto) => {
+    const partes = bruto.split(/^---\s*$/m);
+    return partes.length >= 3 ? partes[1] : bruto;
+  };
+  const limpar = (bruto) => narrado(bruto).split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^(#|\[VISUAL|---|\||>|- \[)/.test(l))
+    .map((l) => l.replace(/\[[^\]]*\]/g, "").replace(/\*\*/g, "").trim())
+    .filter(Boolean);
+
+  const mostrarEstado = () => { $("estado").textContent = `velocidade ${velocidade} · letra ${tamanho}`; };
+
+  function quadro(t) {
+    if (rodando) {
+      if (ultimo) posicao += velocidade * (t - ultimo) / 1000;
+      $("palco").scrollTop = posicao;
+    }
+    ultimo = t;
+    requestAnimationFrame(quadro);
+  }
+
+  $("comecar").onclick = () => {
+    const linhas = limpar($("entrada").value);
+    if (!linhas.length) return;
+    guardar("tp-roteiro", $("entrada").value);
+    $("texto").innerHTML = "";
+    for (const l of linhas) { const p = document.createElement("p"); p.textContent = l; $("texto").appendChild(p); }
+    $("texto").style.setProperty("--tamanho", tamanho + "px");
+    $("preparo").style.display = "none";
+    $("palco").style.display = "block";
+    posicao = 0; rodando = false; $("pausar").textContent = "Rolar";
+    mostrarEstado();
+  };
+
+  const alternar = () => { rodando = !rodando; ultimo = 0; $("pausar").textContent = rodando ? "Pausar" : "Rolar"; };
+  $("pausar").onclick = alternar;
+  $("texto").onclick = alternar;
+  $("maisDevagar").onclick = () => { velocidade = Math.max(10, velocidade - 5); guardar("tp-velocidade", velocidade); mostrarEstado(); };
+  $("maisRapido").onclick = () => { velocidade += 5; guardar("tp-velocidade", velocidade); mostrarEstado(); };
+  $("menor").onclick = () => { tamanho = Math.max(24, tamanho - 4); $("texto").style.setProperty("--tamanho", tamanho + "px"); guardar("tp-tamanho", tamanho); mostrarEstado(); };
+  $("maior").onclick = () => { tamanho += 4; $("texto").style.setProperty("--tamanho", tamanho + "px"); guardar("tp-tamanho", tamanho); mostrarEstado(); };
+  $("sair").onclick = () => { rodando = false; $("palco").style.display = "none"; $("preparo").style.display = "block"; };
+  $("palco").addEventListener("scroll", () => { if (!rodando) posicao = $("palco").scrollTop; });
+  document.addEventListener("keydown", (e) => {
+    if ($("palco").style.display !== "block") return;
+    if (e.code === "Space") { e.preventDefault(); alternar(); }
+    if (e.key === "ArrowUp") { posicao = Math.max(0, posicao - 120); $("palco").scrollTop = posicao; }
+    if (e.key === "ArrowDown") { posicao += 120; $("palco").scrollTop = posicao; }
+  });
+  requestAnimationFrame(quadro);
+</script>
+</body>
+</html>

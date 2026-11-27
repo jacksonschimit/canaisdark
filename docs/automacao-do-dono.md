@@ -52,7 +52,7 @@ As gravações já são transcritas. Com 2 ou 3 delas, dá para montar um perfil
 A gravação é a maior proteção do canal contra o rótulo de "conteúdo inautêntico". Em vez de tirar a voz, tirar o trabalho em volta dela:
 
 - **Teleprompter:** página com o roteiro rolando no ritmo dele, aberta no celular ou no computador.
-- **Errou, repete a frase e segue.** O pipeline compara a gravação com o roteiro e fica com a última tentativa de cada frase. Sem edição e sem regravar tudo. Hoje esse corte é manual; a automação é construir isso.
+- **Errou, repete a frase e segue.** O pipeline compara a gravação com o roteiro e fica com a última tentativa de cada frase. Sem edição e sem regravar tudo. **Feito em 27/11/2026:** `ferramentas/limpar_tentativas.py`.
 - **Gravar 2 ou 3 roteiros na mesma sessão**, uma vez a cada duas ou três semanas.
 
 **Voz clonada do próprio dono:** é possível (ElevenLabs, plano pago) e é a voz dele, mas sintética. Contraria a regra atual do projeto e aumenta o risco de o canal ser lido como produção automática. Opção para reavaliar depois de 10 vídeos publicados, talvez só para os cortes.

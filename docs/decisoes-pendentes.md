@@ -108,7 +108,7 @@ Proposta: criar `/pesquisar`, `/roteiro`, `/cenas`, `/montar` e `/cortes` no rep
 - **A (recomendado):** aprovar e construir junto com o piloto, testando cada comando no vídeo do Cruzeiro.
 - B: só depois de o piloto estar publicado.
 
-## 9. Tirar trabalho do dono (27/11/2026)
+## 9. Tirar trabalho do dono (27/11/2026) — **decidido: A** ("gostei", 27/11/2026)
 
 Detalhe em `docs/automacao-do-dono.md`.
 

@@ -34,6 +34,10 @@ O Claude pesquisa e traz opções com recomendação; o dono decide e grava. Nã
 
 Detalhes e pesquisa: `docs/contexto-inicial.md`.
 
+## Formato do arquivo de roteiro
+
+Em `roteiros/NNN-tema/roteiro.md`, o texto narrado fica **entre a primeira e a segunda linha `---`**. Antes vai o cabeçalho (títulos, duração); depois, cortes sugeridos, pontos a conferir e fontes. O teleprompter e o `limpar_tentativas.py` usam só esse trecho. Dentro dele, linhas `[VISUAL: ...]`, títulos `##` e marcas `[F1]` não são lidas.
+
 ## Regras de conteúdo
 
 - Todo número e toda data têm fonte no roteiro.
@@ -53,14 +57,14 @@ Detalhes e pesquisa: `docs/contexto-inicial.md`.
 - `roteiros/NNN-tema/`: roteiro e fontes de cada vídeo.
 - `video/`: projeto Remotion (animações). Tema visual em `video/src/estilo/tema.ts` (a cor `clube` muda a cada episódio); escudo e moeda em `video/src/componentes/Simbolos.tsx`; cada corte tem um arquivo de dados (falas, tempos, números) separado do arquivo de animação.
 - `demos/`: vídeos de demonstração renderizados.
-- `ferramentas/`: scripts do pipeline de áudio. `tratar_audio.sh` (limpa e nivela a gravação), `transcrever.py` (Whisper, tempo por palavra; precisa de `pip install faster-whisper`), `aplicar_cortes.py` (remove erros de fala e ajusta os tempos).
+- `ferramentas/`: scripts do pipeline de áudio. `tratar_audio.sh` (limpa e nivela a gravação), `transcrever.py` (Whisper, tempo por palavra; precisa de `pip install faster-whisper`), `aplicar_cortes.py` (remove erros de fala e ajusta os tempos), `limpar_tentativas.py` (acha as frases repetidas na gravação e fica com a última tentativa), `teleprompter.html` (abrir no navegador do celular ou do computador para gravar).
 - `gravacoes/brutas/`: narrações originais do dono. As tratadas são geradas de novo pelos scripts e não vão para o git.
 
 ## Da gravação ao vídeo
 
 1. `ferramentas/tratar_audio.sh gravacoes/brutas/X.m4a gravacoes/tratadas/X.wav`
 2. `python3 ferramentas/transcrever.py gravacoes/tratadas/X.wav palavras.json`
-3. Se houver erro de fala: `ferramentas/aplicar_cortes.py` com os trechos a remover.
+3. Tentativas repetidas: `python3 ferramentas/limpar_tentativas.py palavras.json roteiros/NNN/roteiro.md` mostra o que seria cortado; com `--aplicar audio.wav saida.wav saida.json` corta. Outros erros: `ferramentas/aplicar_cortes.py` com os trechos a remover.
 4. Áudio final em `video/public/`; palavras em `video/src/cortes/<corte>.palavras.json`, com o texto revisado à mão (nomes próprios, pontuação).
 5. As cenas e a legenda usam `marca("palavra")` para entrar no momento em que a palavra é dita.
 
